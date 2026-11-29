@@ -1,127 +1,141 @@
 
-<h1 align="center">Hi, I'm Meryem Benhettal 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  Data Science & Artificial Intelligence Student
-</h3>
+# Meryem Benhettal
 
-<p align="center">
-  Master's Student in Data Science and Intelligent Systems
-  <br/>
-  Interested in Machine Learning, Deep Learning, NLP and Big Data.
-</p>
+### Data Science | Artificial Intelligence | Big Data
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/meryem-benhettal-25a926231">
-    LinkedIn
-  </a>
-  •
-  <a href="https://github.com/meryembenhettal">
-    GitHub
-  </a>
-</p>
+Master's Student in Data Science and Intelligent Systems
+
+<br/>
+
+<a href="https://github.com/meryembenhettal">
+  <img src="https://img.shields.io/badge/GitHub-meryembenhettal-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/meryem-benhettal-25a926231">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-I am a Master's student in Data Science and Intelligent Systems,
-passionate about Artificial Intelligence and data-driven technologies.
+I am a Master's student in **Data Science and Intelligent Systems**, 
+with a strong interest in Artificial Intelligence, intelligent systems,
+and data-driven technologies.
 
-My interests include:
+I am interested in designing and developing intelligent solutions
+that transform complex data into meaningful insights.
 
-- Machine Learning and Predictive Analytics
+My academic and technical interests include:
+
+- Artificial Intelligence and Machine Learning
 - Deep Learning and Neural Networks
 - Natural Language Processing (NLP)
+- Computer Vision
 - Big Data and Distributed Systems
-- Data Engineering and Intelligent Applications
+- Data Engineering and Predictive Analytics
 
-I enjoy transforming data into meaningful insights and
-developing practical AI-powered solutions.
+🎓 **Academic Focus:** Data Science & Intelligent Systems
 
-🎯 **Currently looking for:**
-A 4–6 month end-of-studies internship (PFE)
-in Data Science, Artificial Intelligence or Big Data.
-
-🌍 Open to international opportunities.
+🎯 **Current Objective:** Seeking a 4–6 month end-of-studies internship (PFE)
+in Data Science, Artificial Intelligence or Big Data, starting February–March 2027.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming**
-- Python
-- SQL
-- JavaScript
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+</p>
 
-**AI & Data Science**
-- Scikit-learn
-- Pandas
-- NumPy
-- TensorFlow / PyTorch (add only if you have actually used them)
-- NLP and BERT
+### AI & Data Science
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" />
+</p>
 
-**Databases**
-- MySQL
-- MariaDB
+### Databases & Big Data
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql" />
+</p>
 
-**Web Development**
-- Flask
-- HTML
-- CSS
-
-**Tools**
-- Git & GitHub
-- Jupyter Notebook
+### Web Development & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,git,github,vscode" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### ✈️ SkyInsight
-Airline Passenger Satisfaction Prediction
+### ✈️ SkyInsight — Airline Passenger Satisfaction Prediction
 
-Machine Learning project focused on analyzing passenger
+Machine Learning project focused on analyzing airline passenger
 experience and predicting customer satisfaction.
 
-Technologies: Python, Pandas, Scikit-learn, Flask.
+**Technologies:** Python, Pandas, Scikit-learn, Flask.
 
-[View Project](https://github.com/meryembenhettal/SkyInsight)
+[Explore Repository](https://github.com/meryembenhettal/SkyInsight)
 
-### 💡 Lanterne
-AI-powered News Analysis Application
+---
 
-An application integrating NLP and a fine-tuned BERT model
-to analyze news through an interactive interface.
+### 💡 Lanterne — NLP-Based Application
 
-Technologies: Python, Flask, BERT, MariaDB.
+An intelligent application integrating Natural Language Processing
+and a fine-tuned BERT model.
 
-[View Project](https://github.com/meryembenhettal/lnaterne)
+**Technologies:** Python, Flask, BERT, MariaDB.
+
+[Explore Repository](https://github.com/meryembenhettal/lnaterne)
+
+---
 
 ### 🌐 Personal Portfolio
 
-A personal website presenting my academic background,
-skills and projects.
+A personal website showcasing my academic background,
+technical skills and projects.
 
-[View Project](https://github.com/meryembenhettal/portfolio)
+[Explore Repository](https://github.com/meryembenhettal/portfolio)
 
 ---
 
-## 📚 Currently Learning
+## 📚 Currently Exploring
 
-- Advanced Machine Learning
+- Advanced Machine Learning algorithms
 - Deep Learning architectures
-- Big Data technologies
-- Distributed database systems
-- AI research methodologies
+- Natural Language Processing
+- Distributed Data Processing
+- NoSQL and Distributed Databases
+- Intelligent Systems Design
 
 ---
 
-## 📫 Let's Connect
+## 📊 GitHub Analytics
 
-I am open to research collaborations, academic projects
-and international internship opportunities.
+<div align="center">
 
-- LinkedIn: [Meryem Benhettal](https://www.linkedin.com/in/meryem-benhettal-25a926231)
-- GitHub: [@meryembenhettal](https://github.com/meryembenhettal)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=meryembenhettal&show_icons=true&theme=tokyonight&hide_border=true" />
 
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meryembenhettal&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Connect
+
+**Data Science | Artificial Intelligence | Intelligent Systems**
+
+<a href="https://github.com/meryembenhettal">GitHub</a> •
+<a href="https://www.linkedin.com/in/meryem-benhettal-25a926231">LinkedIn</a>
+
+</div>
